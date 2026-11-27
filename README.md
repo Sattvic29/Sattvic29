@@ -4,7 +4,7 @@
 
 I'm interested in building efficient software, understanding system-level programming, and exploring computer graphics and GPU computing.
 
-I enjoy working with **C, OpenGL, Windows API, CUDA and OpenCL**, with a focus on systems development, real-time rendering and software engineering.
+I enjoy working with **C, OpenGL, Windows API, CUDA, OpenCL and Blender**, with a focus on systems development, real-time rendering and software engineering.
 
 ---
 
@@ -22,6 +22,7 @@ I enjoy working with **C, OpenGL, Windows API, CUDA and OpenCL**, with a focus o
 ### Graphics & Development
 
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 ![Windows API](https://img.shields.io/badge/Windows_API-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ### Tools & Platforms
@@ -41,6 +42,7 @@ I enjoy working with **C, OpenGL, Windows API, CUDA and OpenCL**, with a focus o
 - CUDA & OpenCL
 - Computer Graphics
 - OpenGL & Real-Time Rendering
+- 3D Modeling & Animation with Blender
 - Windows Application Development
 
 ---
@@ -79,14 +81,18 @@ A collection of graphics programming assignments exploring computer graphics and
   <img src="https://img.shields.io/badge/VIEW_OPENGL_PROJECTS-5C2D91?style=for-the-badge&logo=opengl&logoColor=white">
 </a>
 
+---
 
 ## 🎯 Currently Exploring
 
 - GPU Programming with CUDA
 - Parallel Computing with OpenCL
 - Computer Graphics and OpenGL
+- 3D Modeling & Rendering with Blender
 - Systems-level software development
 - Real-Time Rendering
+
+---
 
 ## 📫 Let's Connect
 
